@@ -1,0 +1,95 @@
+/* si theme: Gallery
+   tokens and looks only; edit here or in the Theme view of si Studio */
+:root {
+  --si-bg: #ffffff;
+  --si-fg: #0a0a0a;
+  --si-muted: #6b6b6b;
+  --si-surface: #ffffff;
+  --si-surface-2: #f4f4f4;
+  --si-line: #e6e6e6;
+  --si-accent: #0a0a0a;
+  --si-accent-2: #474747;
+  --si-on-accent: #ffffff;
+  --si-ok: #2f6b3a;
+  --si-warn: #8a5a00;
+  --si-crit: #a52a2a;
+  --si-font-body: "Inter Tight", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --si-font-heading: "Inter Tight", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --si-font-mono: "Geist Mono", ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --si-heading-weight: 300;
+  --si-heading-case: none;
+  --si-heading-tracking: -0.045em;
+  --si-radius: 0;
+  --si-shadow: none;
+  --si-scale: 1;
+  --si-h1-size: 3.1em;
+  --si-h2-size: 1.8em;
+  --si-gap: 1.4em;
+  --si-pad-x: max(1.1rem, 7cqi);
+  --si-pad-y: max(1rem, 6cqb);
+  --si-measure: 72ch;
+  --si-figure-max: 60cqb;
+  --si-transition-duration: .55s;
+  --si-step-duration: .45s;
+  --si-canvas-duration: .7s;
+  --si-morph-duration: .7s;
+  --si-morph-ease: cubic-bezier(.3,.1,.2,1);
+  --si-slide-bg: transparent;
+  --si-prose-size: 1.06rem;
+  --si-prose-leading: 1.7;
+}
+:root[data-si-mode="dark"] {
+  --si-bg: #0a0a0a;
+  --si-fg: #f5f5f5;
+  --si-muted: #9a9a9a;
+  --si-surface: #121212;
+  --si-surface-2: #181818;
+  --si-line: #262626;
+  --si-accent: #f5f5f5;
+  --si-accent-2: #cfcfcf;
+  --si-on-accent: #0a0a0a;
+  --si-ok: #7cc58f;
+  --si-warn: #e0b25a;
+  --si-crit: #f08a8a;
+  --si-shadow: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-si-mode]) {
+    --si-bg: #0a0a0a;
+    --si-fg: #f5f5f5;
+    --si-muted: #9a9a9a;
+    --si-surface: #121212;
+    --si-surface-2: #181818;
+    --si-line: #262626;
+    --si-accent: #f5f5f5;
+    --si-accent-2: #cfcfcf;
+    --si-on-accent: #0a0a0a;
+    --si-ok: #7cc58f;
+    --si-warn: #e0b25a;
+    --si-crit: #f08a8a;
+    --si-shadow: none;
+  }
+}
+
+/* looks */
+/* gallery: a lean si theme (v6.9.1) made for page-layout: focus, white walls and one light sans.
+ * ThemeCSS emits this inside @layer si.theme after the theme's tokens, only
+ * for pages and decks that use it; its url() fonts (latin subsets, SIL Open
+ * Font License, see fonts/OFL.txt) become data URIs then. si's own looks
+ * follow in the same layer, so rules are prefixed html. */
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:300 600;font-display:swap;src:url("fonts/inter-tight-normal-300-600.woff2") format("woff2")}
+@font-face{font-family:"Geist Mono";font-style:normal;font-weight:400 500;font-display:swap;src:url("fonts/geist-mono-normal-400-500.woff2") format("woff2")}
+
+html .si-doc-body pre,html .si-slide pre.si-code{box-shadow:none;border:1px solid var(--si-line)}
+html .si-table-wrap th{background:transparent;color:var(--si-muted);font-weight:500;font-size:.82em;letter-spacing:.04em}
+html .si-doc-body blockquote{border-left-width:1px;font-style:normal}
+html .si-doc-title{font-size:clamp(2.6rem,1.4rem + 4vw,5rem);line-height:1;font-weight:300}
+html .si-doc-head{border-bottom:0}
+html .si-doc-body h2:not(.si-script-act){font-size:1.9em;font-weight:300;border-top:1px solid var(--si-fg);padding-top:.8em;margin-top:2.4em}
+html .si-doc-body h3{font-weight:500}
+html .si-doc-body a{text-decoration-thickness:1px;text-underline-offset:.25em}
+html .si-kicker{font-family:var(--si-font-mono);text-transform:uppercase;letter-spacing:.12em;color:var(--si-muted)}
+html .si-slide:is(.si-title,.si-closing){--si-slide-bg:linear-gradient(var(--si-fg),var(--si-fg)) 6cqi calc(100% - 6cqi)/10cqi 1px no-repeat}
+html :is(.si-title,.si-closing) h1.si-heading{font-weight:300;letter-spacing:-.05em}
+html :is(.si-title,.si-closing) h1.si-heading::after{background:var(--si-fg);height:1px;width:2em}
+html .si-content h2.si-heading::after{height:1px;background:var(--si-fg)}

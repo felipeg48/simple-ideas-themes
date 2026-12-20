@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "themes": [
+    {
+      "name": "bistro",
+      "label": "Bistro",
+      "about": "a restaurant menu: cream card, tomato and olive, Didone titles, dotted price leaders",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "classic",
+      "kind": "topic",
+      "preview": "themes/bistro/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "memoir",
+      "label": "Memoir",
+      "about": "a life story: sepia paper, Garamond, drop caps, photographs as prints",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "classic",
+      "kind": "topic",
+      "preview": "themes/memoir/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "storefront",
+      "label": "Storefront",
+      "about": "an online shop: white shelves, coral and indigo, rounded cards, price-tag labels",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "classic",
+      "kind": "topic",
+      "preview": "themes/storefront/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "pipeline",
+      "label": "Pipeline",
+      "about": "a delivery pipeline: navy and signal green, sections as stages on one line",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "classic",
+      "kind": "topic",
+      "preview": "themes/pipeline/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "shipyard",
+      "label": "Shipyard",
+      "about": "a container yard: steel blue, container orange, ribbed panels, numbered boxes",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "classic",
+      "kind": "topic",
+      "preview": "themes/shipyard/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "schema",
+      "label": "Schema",
+      "about": "a database: grid paper, teal and amber, sections as tables with a key",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "classic",
+      "kind": "topic",
+      "preview": "themes/schema/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "syntax",
+      "label": "Syntax",
+      "about": "a code editor: ink and violet, comment-style headings, a blinking cursor on the title",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "classic",
+      "kind": "topic",
+      "preview": "themes/syntax/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "quarterly",
+      "label": "Quarterly",
+      "about": "a business report: navy, teal and gold, bold section bars, numbers that line up",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "classic",
+      "kind": "topic",
+      "preview": "themes/quarterly/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "playbill",
+      "label": "Playbill",
+      "about": "a theatre programme: burgundy and gold, Didone capitals, a spotlight on the title",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "classic",
+      "kind": "topic",
+      "preview": "themes/playbill/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "campus",
+      "label": "Campus",
+      "about": "a classroom: warm paper and highlighter by day, a chalkboard at night",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "classic",
+      "kind": "topic",
+      "preview": "themes/campus/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "gallery",
+      "label": "Gallery",
+      "about": "white walls and one large light sans; the contents wait as ticks at the edge",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "focus",
+      "kind": "lean",
+      "preview": "themes/gallery/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "margin",
+      "label": "Margin",
+      "about": "a scholar's page: a serif column, small caps, hanging section numbers, the contents tucked away",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "focus",
+      "kind": "lean",
+      "preview": "themes/margin/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "dossier",
+      "label": "Dossier",
+      "about": "a case file: a grey folder panel with a tab, condensed headings, mono labels",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "split",
+      "kind": "lean",
+      "preview": "themes/dossier/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "editorial",
+      "label": "Editorial",
+      "about": "a feature story: a huge light italic serif title, big pull quotes, wide pictures",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "magazine",
+      "kind": "lean",
+      "preview": "themes/editorial/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "stack",
+      "label": "Stack",
+      "about": "every section a card with its big number in the corner, a pill bar of sections on top",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "cards",
+      "kind": "lean",
+      "preview": "themes/stack/preview.jpg",
+      "since": "si 6.9.1"
+    },
+    {
+      "name": "console",
+      "label": "Console",
+      "about": "a terminal session: mono headings with prompts, a floating tab bar at the bottom",
+      "author": "simple-ideas",
+      "license": "Apache-2.0 (CSS) \u00b7 SIL OFL 1.1 (fonts)",
+      "page-layout": "dock",
+      "kind": "lean",
+      "preview": "themes/console/preview.jpg",
+      "since": "si 6.9.1"
+    }
+  ]
+}

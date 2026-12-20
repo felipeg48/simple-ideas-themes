@@ -1,0 +1,95 @@
+/* si theme: Campus
+   tokens and looks only; edit here or in the Theme view of si Studio */
+:root {
+  --si-bg: #fffdf5;
+  --si-fg: #1f2430;
+  --si-muted: #575e6c;
+  --si-surface: #ffffff;
+  --si-surface-2: #f6f1de;
+  --si-line: #e8e1c6;
+  --si-accent: #1f56d6;
+  --si-accent-2: #b83f0b;
+  --si-on-accent: #ffffff;
+  --si-ok: #1d7a43;
+  --si-warn: #9a5800;
+  --si-crit: #b42318;
+  --si-font-body: "Jost", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --si-font-heading: "Jost", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --si-font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --si-heading-weight: 500;
+  --si-heading-case: none;
+  --si-heading-tracking: -0.01em;
+  --si-radius: .7em;
+  --si-shadow: 0 .3em 1em rgb(31 36 48 / .08);
+  --si-scale: 1;
+  --si-h1-size: 3.1em;
+  --si-h2-size: 1.8em;
+  --si-gap: 1.4em;
+  --si-pad-x: max(1.1rem, 7cqi);
+  --si-pad-y: max(1rem, 6cqb);
+  --si-measure: 72ch;
+  --si-figure-max: 60cqb;
+  --si-transition-duration: .55s;
+  --si-step-duration: .45s;
+  --si-canvas-duration: .7s;
+  --si-morph-duration: .7s;
+  --si-morph-ease: cubic-bezier(.3,.1,.2,1);
+  --si-slide-bg: transparent;
+  --si-prose-leading: 1.7;
+}
+:root[data-si-mode="dark"] {
+  --si-bg: #16251f;
+  --si-fg: #eef3ea;
+  --si-muted: #a9bba9;
+  --si-surface: #1c2e27;
+  --si-surface-2: #213830;
+  --si-line: #34503f;
+  --si-accent: #ffd166;
+  --si-accent-2: #8ecae6;
+  --si-on-accent: #16251f;
+  --si-ok: #6ee7a0;
+  --si-warn: #fbbf24;
+  --si-crit: #ff8a80;
+  --si-shadow: 0 .6em 1.8em rgb(0 0 0 / .45);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-si-mode]) {
+    --si-bg: #16251f;
+    --si-fg: #eef3ea;
+    --si-muted: #a9bba9;
+    --si-surface: #1c2e27;
+    --si-surface-2: #213830;
+    --si-line: #34503f;
+    --si-accent: #ffd166;
+    --si-accent-2: #8ecae6;
+    --si-on-accent: #16251f;
+    --si-ok: #6ee7a0;
+    --si-warn: #fbbf24;
+    --si-crit: #ff8a80;
+    --si-shadow: 0 .6em 1.8em rgb(0 0 0 / .45);
+  }
+}
+
+/* looks */
+/* campus: a topic si theme (v6.9.1), a classroom. ThemeCSS emits this inside
+ * @layer si.theme after the theme's tokens, only for pages and decks that use
+ * it; its url() fonts (latin subsets, SIL Open Font License, see
+ * fonts/OFL.txt) become data URIs then. si's own looks follow in the same
+ * layer, so rules are prefixed html. */
+@font-face{font-family:"Jost";font-style:normal;font-weight:300 500;font-display:swap;src:url("fonts/jost-normal-300-500.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/plex-mono-normal-400.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/plex-mono-normal-500.woff2") format("woff2")}
+html .si-doc-body h2:not(.si-script-act),html .si-slide .si-heading{background:linear-gradient(transparent 58%,color-mix(in srgb,var(--si-accent-2) 28%,transparent) 58% 92%,transparent 92%);box-decoration-break:clone;-webkit-box-decoration-break:clone;width:fit-content}
+html .si-doc-body h2:not(.si-script-act){border-top:0}
+html .si-slide:is(.si-title,.si-closing){background:radial-gradient(circle at 20% 25%,color-mix(in srgb,var(--si-accent) 10%,transparent),transparent 30%),radial-gradient(circle at 80% 75%,color-mix(in srgb,var(--si-accent-2) 10%,transparent),transparent 30%),var(--si-bg)}
+html .si-kicker{display:inline-block;background:var(--si-accent);color:var(--si-on-accent);padding:.2em .8em;border-radius:999px;letter-spacing:.04em;rotate:-1.5deg}
+html :is(.si-doc-body,.si-slide) ol{list-style:none;counter-reset:camp}
+html :is(.si-doc-body,.si-slide) ol>li{counter-increment:camp;position:relative}
+html :is(.si-doc-body,.si-slide) ol>li::before{content:counter(camp);position:absolute;left:-2em;top:.1em;width:1.5em;height:1.5em;border-radius:50%;display:grid;place-items:center;background:var(--si-accent);color:var(--si-on-accent);font-size:.8em;font-weight:500}
+html :is(.si-card,.si-fc-face){border-radius:var(--si-radius);box-shadow:var(--si-shadow);border:1px solid var(--si-line)}
+html .si-table-wrap{border:1px solid var(--si-line);border-radius:var(--si-radius);overflow:hidden}
+html .si-table-wrap th{background:var(--si-surface-2);text-transform:none;letter-spacing:0;font-weight:500;color:var(--si-fg)}
+html .si-doc-body blockquote{border-left:.3em solid var(--si-accent-2);border-radius:0 var(--si-radius) var(--si-radius) 0;background:var(--si-surface-2);padding:.8em 1em;font-style:normal}
+html .si-script-character{color:var(--si-accent)}
+@media (prefers-color-scheme:dark){html:not([data-si-mode]) .si-slide{--si-slide-bg:radial-gradient(color-mix(in srgb,var(--si-fg) 4%,transparent) 1px,transparent 1.5px) 0 0/1.1cqi 1.1cqi}}
+html[data-si-mode=dark] .si-slide{--si-slide-bg:radial-gradient(color-mix(in srgb,var(--si-fg) 4%,transparent) 1px,transparent 1.5px) 0 0/1.1cqi 1.1cqi}
